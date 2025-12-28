@@ -1,0 +1,40 @@
+/* Force the module container itself to be small */
+.module.MMM-RandomSlideshow {
+  width: 525px;      /* adjust size */
+  height: 525px;     /* adjust size */
+  margin: 0 auto;
+  overflow: hidden !important;
+  position: relative;
+  top: -100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Wrapper inside the module */
+.slideshow-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container that holds the image */
+.slideshow-container {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* The image itself */
+.slideshow-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 1;
+  transition: opacity 1s ease-in-out;
+}
